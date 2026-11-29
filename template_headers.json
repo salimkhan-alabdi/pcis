@@ -1,0 +1,541 @@
+{
+  "sheet2": [
+    {
+      "col": "B",
+      "index": 2,
+      "title": "No. "
+    },
+    {
+      "col": "C",
+      "index": 3,
+      "title": "Tovar (xizmat)lar nomi / Product's name "
+    },
+    {
+      "col": "D",
+      "index": 4,
+      "title": "Bir komplekt tarkibiga quyidagilar kiradi / One set includes"
+    },
+    {
+      "col": "E",
+      "index": 5,
+      "title": "Ishlab chiqarilgan yili / Year of Manufacture"
+    },
+    {
+      "col": "F",
+      "index": 6,
+      "title": "Seriya raqami / Serial number "
+    },
+    {
+      "col": "G",
+      "index": 7,
+      "title": "Ishlab chiqaruvchi / \nName of Manufacturer "
+    },
+    {
+      "col": "H",
+      "index": 8,
+      "title": "Ishlab chiqarilgan mamlakat / Country of Manufacture"
+    },
+    {
+      "col": "I",
+      "index": 9,
+      "title": "Modeli / Model"
+    },
+    {
+      "col": "J",
+      "index": 10,
+      "title": "Yetkazib beruvchi / Supplier "
+    },
+    {
+      "col": "K",
+      "index": 11,
+      "title": "O‘lchov birligi / Unit"
+    },
+    {
+      "col": "L",
+      "index": 12,
+      "title": "Miqdori / Q-ty"
+    },
+    {
+      "col": "M",
+      "index": 13,
+      "title": "Narxi / Unit cost (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "N",
+      "index": 14,
+      "title": "Yetkazib berish qiymati / Total (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "O",
+      "index": 15,
+      "title": "Narxi / Unit cost (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "P",
+      "index": 16,
+      "title": "Yetkazib berish qiymati / Total (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "Q",
+      "index": 17,
+      "title": "Tovarlarga tegishli qo‘shimcha xizmatlar narxi / Cost of Ancillary Services Related to Goods (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "R",
+      "index": 18,
+      "title": "Tovarlarga tegishli qo‘shimcha xizmatlar narxi / Cost of Ancillary Services Related to Goods (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "S",
+      "index": 19,
+      "title": "Mamlakat ichidagi barcha logistika xizmatlari qiymati / Cost of All Domestic Logistics Services (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "T",
+      "index": 20,
+      "title": "Mamlakat ichidagi barcha logistika xizmatlari qiymati / Cost of All Domestic Logistics Services (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "U",
+      "index": 21,
+      "title": "Havo transportida tashish qiymati / Air Freight Cost (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "V",
+      "index": 22,
+      "title": "Havo transportida tashish qiymati / Air Freight Cost (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "W",
+      "index": 23,
+      "title": "Sug‘urta qiymati / Insurance Cost (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "X",
+      "index": 24,
+      "title": "Sug‘urta qiymati / Insurance Cost (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "Y",
+      "index": 25,
+      "title": "Qadoqlash qiymati / Packaging Cost (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "Z",
+      "index": 26,
+      "title": "Qadoqlash qiymati / Packaging Cost (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "AA",
+      "index": 27,
+      "title": "Shartnomaning umumiy summasi / Total Contract Amount (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "AB",
+      "index": 28,
+      "title": "Shartnomaning umumiy summasi / Total Contract Amount (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "AC",
+      "index": 29,
+      "title": "Shartnoma raqami / Contract Number"
+    },
+    {
+      "col": "AD",
+      "index": 30,
+      "title": "Shartnoma tuzilgan sana / Contract Date"
+    },
+    {
+      "col": "AE",
+      "index": 31,
+      "title": "Uskunaning kelib tushgan sanasi (Yuk bojxona deklaratsiyasi №40) / Equipment Receipt Date (Cargo Customs Declaration No. 40)"
+    },
+    {
+      "col": "AF",
+      "index": 32,
+      "title": "Kafolat muddati / Warranty Period"
+    },
+    {
+      "col": "AG",
+      "index": 33,
+      "title": "Transfer raqami / Transfer No."
+    },
+    {
+      "col": "AH",
+      "index": 34,
+      "title": "Viloyat / Region"
+    },
+    {
+      "col": "AI",
+      "index": 35,
+      "title": "Sanepidqo‘m va uning tizimidagi hududiy boshqarmalar, tuman (shahar) bo‘limlari, ilmiy-tadqiqot institutlari va markazlar / Sanitary and Epidemiological Committee (Sanepidqo‘m) and its regional departments, district (city) divisions, research institutes and centers"
+    },
+    {
+      "col": "AJ",
+      "index": 36,
+      "title": "STIR / TIN "
+    },
+    {
+      "col": "AK",
+      "index": 37,
+      "title": "Seriya raqami / Serial number "
+    },
+    {
+      "col": "AL",
+      "index": 38,
+      "title": "Inventar raqami / Inventory No."
+    },
+    {
+      "col": "AM",
+      "index": 39,
+      "title": "Joylashgan joyi / Location"
+    },
+    {
+      "col": "AN",
+      "index": 40,
+      "title": "O‘lchov birligi / Unit"
+    },
+    {
+      "col": "AO",
+      "index": 41,
+      "title": "Miqdori / Q-ty"
+    },
+    {
+      "col": "AP",
+      "index": 42,
+      "title": "Narxi / Unit cost (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "AQ",
+      "index": 43,
+      "title": "Yetkazib berish qiymati / Total (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "AR",
+      "index": 44,
+      "title": "Narxi / Unit cost (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "AS",
+      "index": 45,
+      "title": "Yetkazib berish qiymati / Total (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "AT",
+      "index": 46,
+      "title": "Tovarlarga tegishli qo‘shimcha xizmatlar narxi / Cost of Ancillary Services Related to Goods (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "AU",
+      "index": 47,
+      "title": "Tovarlarga tegishli qo‘shimcha xizmatlar narxi / Cost of Ancillary Services Related to Goods (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "AV",
+      "index": 48,
+      "title": "Mamlakat ichidagi barcha logistika xizmatlari qiymati / Cost of All Domestic Logistics Services (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "AW",
+      "index": 49,
+      "title": "Mamlakat ichidagi barcha logistika xizmatlari qiymati / Cost of All Domestic Logistics Services (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "AX",
+      "index": 50,
+      "title": "Havo transportida tashish qiymati / Air Freight Cost (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "AY",
+      "index": 51,
+      "title": "Havo transportida tashish qiymati / Air Freight Cost (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "AZ",
+      "index": 52,
+      "title": "Sug‘urta qiymati / Insurance Cost (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "BA",
+      "index": 53,
+      "title": "Sug‘urta qiymati / Insurance Cost (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "BB",
+      "index": 54,
+      "title": "Qadoqlash qiymati / Packaging Cost (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "BC",
+      "index": 55,
+      "title": "Qadoqlash qiymati / Packaging Cost (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "BD",
+      "index": 56,
+      "title": "Dalolatnomaning umumiy summasi / Total Amount of the Certificate (AQSh dollarida / in USD)"
+    },
+    {
+      "col": "BE",
+      "index": 57,
+      "title": "Dalolatnomaning umumiy summasi / Total Amount of the Certificate (O'zR so'mida / in UZS)"
+    },
+    {
+      "col": "BF",
+      "index": 58,
+      "title": "Dalolatnomaning raqami / Certificate Number"
+    },
+    {
+      "col": "BG",
+      "index": 59,
+      "title": "Dalolatnoma sanasi / Certificate Date"
+    },
+    {
+      "col": "BH",
+      "index": 60,
+      "title": "Moddiy javobgar shaxsning F.I.Sh. / Full Name of the Person in Charge of Material Assets"
+    }
+  ],
+  "sheet3": [
+    {
+      "col": "B",
+      "index": 2,
+      "title": "T/r / No."
+    },
+    {
+      "col": "C",
+      "index": 3,
+      "title": "Shartnoma raqami / Contract Number"
+    },
+    {
+      "col": "D",
+      "index": 4,
+      "title": "Shartnoma tuzilgan sana / Contract Date"
+    },
+    {
+      "col": "E",
+      "index": 5,
+      "title": "Transfer raqami / Transfer Number"
+    },
+    {
+      "col": "F",
+      "index": 6,
+      "title": "Transfer sanasi / Transfer Date"
+    },
+    {
+      "col": "G",
+      "index": 7,
+      "title": "Tovar (uskuna) nomi / Goods (Equipment) Description"
+    },
+    {
+      "col": "H",
+      "index": 8,
+      "title": "Bir komplekt tarkibi / Components Included in One Set"
+    },
+    {
+      "col": "I",
+      "index": 9,
+      "title": "Ishlab chiqarilgan yili / Year of Manufacture"
+    },
+    {
+      "col": "J",
+      "index": 10,
+      "title": "Seriya raqami / Serial Number"
+    },
+    {
+      "col": "K",
+      "index": 11,
+      "title": "Ishlab chiqaruvchi nomi / Manufacturer"
+    },
+    {
+      "col": "L",
+      "index": 12,
+      "title": "Kelib chiqish mamlakati / Country of Origin"
+    },
+    {
+      "col": "M",
+      "index": 13,
+      "title": "Modeli / Model"
+    },
+    {
+      "col": "N",
+      "index": 14,
+      "title": "Yetkazib beruvchi nomi / Supplier"
+    },
+    {
+      "col": "O",
+      "index": 15,
+      "title": "O‘lchov birligi / Unit of Measure"
+    },
+    {
+      "col": "P",
+      "index": 16,
+      "title": "Miqdori / Quantity"
+    },
+    {
+      "col": "Q",
+      "index": 17,
+      "title": "Bir birlik narxi (AQSh dollarida) / Unit Price (USD)"
+    },
+    {
+      "col": "R",
+      "index": 18,
+      "title": "Jami tovar qiymati (AQSh dollarida) / Total Goods Value (USD)"
+    },
+    {
+      "col": "S",
+      "index": 19,
+      "title": "Bir birlik narxi (O‘zbekiston so‘mida) Unit Price (UZS)"
+    },
+    {
+      "col": "T",
+      "index": 20,
+      "title": "Jami tovar qiymati (O‘zbekiston so‘mida) / Total Goods Value (UZS)\n"
+    },
+    {
+      "col": "U",
+      "index": 21,
+      "title": "Tovarlarga tegishli qo‘shimcha xizmatlar qiymati (USD) / Ancillary Services Cost (USD)"
+    },
+    {
+      "col": "V",
+      "index": 22,
+      "title": "Tovarlarga tegishli qo‘shimcha xizmatlar qiymati (UZS) / Ancillary Services Cost (UZS)"
+    },
+    {
+      "col": "W",
+      "index": 23,
+      "title": "Mamlakat ichidagi logistika xizmatlari qiymati (USD) / Domestic Logistics Cost (USD)"
+    },
+    {
+      "col": "X",
+      "index": 24,
+      "title": "Mamlakat ichidagi logistika xizmatlari qiymati (UZS) / Domestic Logistics Cost (UZS)"
+    },
+    {
+      "col": "Y",
+      "index": 25,
+      "title": "Havo transportida tashish qiymati (USD) / Air Freight Cost (USD)"
+    },
+    {
+      "col": "Z",
+      "index": 26,
+      "title": "Havo transportida tashish qiymati (UZS) / Air Freight Cost (UZS)"
+    },
+    {
+      "col": "AA",
+      "index": 27,
+      "title": "Sug‘urta qiymati (USD) / Insurance Cost (USD)"
+    },
+    {
+      "col": "AB",
+      "index": 28,
+      "title": "Sug‘urta qiymati (UZS) / Insurance Cost (UZS)"
+    },
+    {
+      "col": "AC",
+      "index": 29,
+      "title": "Qadoqlash qiymati (USD) / Packaging Cost (USD)"
+    },
+    {
+      "col": "AD",
+      "index": 30,
+      "title": "Qadoqlash qiymati (UZS) / Packaging Cost (UZS)"
+    },
+    {
+      "col": "AE",
+      "index": 31,
+      "title": "Shartnomaning umumiy summasi (USD) / Total Contract Amount (USD)"
+    },
+    {
+      "col": "AF",
+      "index": 32,
+      "title": "Shartnomaning umumiy summasi (UZS) / Total Contract Amount (UZS)"
+    },
+    {
+      "col": "AG",
+      "index": 33,
+      "title": "Kafolat muddati / Warranty Period "
+    },
+    {
+      "col": "AH",
+      "index": 34,
+      "title": "Topshirish-qabul qilish dalolatnomasi raqami / Handover and Acceptance Certificate No."
+    },
+    {
+      "col": "AI",
+      "index": 35,
+      "title": "Dalolatnoma sanasi / Certificate Date"
+    },
+    {
+      "col": "AJ",
+      "index": 36,
+      "title": "Viloyat / Region"
+    },
+    {
+      "col": "AK",
+      "index": 37,
+      "title": "Qabul qiluvchi tashkilot / Receiving Organization"
+    },
+    {
+      "col": "AL",
+      "index": 38,
+      "title": "Tashkilotning STIR raqami / Organization's TIN"
+    },
+    {
+      "col": "AM",
+      "index": 39,
+      "title": "Tarkibiy bo‘linma / laboratoriya / Department / Laboratory"
+    },
+    {
+      "col": "AN",
+      "index": 40,
+      "title": "Topshirilgan miqdor / Quantity Transferred"
+    },
+    {
+      "col": "AO",
+      "index": 41,
+      "title": "Dalolatnoma bo‘yicha umumiy qiymat (USD) / Total Value under the Certificate (USD)"
+    },
+    {
+      "col": "AP",
+      "index": 42,
+      "title": "Dalolatnoma bo‘yicha umumiy qiymat (UZS) / Total Value under the Certificate (UZS)"
+    },
+    {
+      "col": "AQ",
+      "index": 43,
+      "title": "Seriya raqami / Serial Number"
+    },
+    {
+      "col": "AR",
+      "index": 44,
+      "title": "Inventar raqami /Inventory Number"
+    },
+    {
+      "col": "AS",
+      "index": 45,
+      "title": "Hisob bo‘yicha miqdori / Book Quantity"
+    },
+    {
+      "col": "AT",
+      "index": 46,
+      "title": "Haqiqiy mavjud miqdori / Actual Quantity"
+    },
+    {
+      "col": "AU",
+      "index": 47,
+      "title": "Inventarizatsiya natijasidagi farq / Inventory Discrepancy"
+    },
+    {
+      "col": "AV",
+      "index": 48,
+      "title": "Texnik holati / Technical Condition"
+    },
+    {
+      "col": "AW",
+      "index": 49,
+      "title": "Moddiy javobgar shaxsning F.I.Sh. / Full Name of the Person Responsible for Material Assets"
+    }
+  ]
+}

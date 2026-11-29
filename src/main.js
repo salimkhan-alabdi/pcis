@@ -23,7 +23,15 @@ import {
   DEFAULT_AUDIT_LOGS,
   TRANSLATIONS
 } from "./data.js";
-import { exportToExcel, parseExcelFile } from "./excelExporter.js";
+import {
+  exportToExcel,
+  parseExcelFile,
+  SHEET2_HEADERS,
+  SHEET3_HEADERS,
+  getUnifiedSheetRecords,
+  exportSheet2Only,
+  exportSheet3Only
+} from "./excelExporter.js";
 
 // Storage Key
 const STORAGE_KEY = "pems_uz_state_v3";
@@ -227,6 +235,25 @@ const dom = {
   passportQuickChips: document.getElementById("passport-quick-chips"),
   rolesMatrixInfo: document.getElementById("roles-matrix-info"),
   auditLogTbody: document.getElementById("audit-log-tbody"),
+
+  // Sheet 2 & Sheet 3 (PEMS Microsoft Excel.xlsx templates)
+  btnExportSheet2: document.getElementById("btn-export-sheet2"),
+  sheet2Search: document.getElementById("sheet2-search"),
+  sheet2FilterRegion: document.getElementById("sheet2-filter-region"),
+  sheet2FilterContract: document.getElementById("sheet2-filter-contract"),
+  sheet2Counter: document.getElementById("sheet2-counter"),
+  sheet2TheadRow: document.getElementById("sheet2-thead-row"),
+  sheet2Tbody: document.getElementById("sheet2-tbody"),
+  sheet2Tfoot: document.getElementById("sheet2-tfoot"),
+
+  btnExportSheet3: document.getElementById("btn-export-sheet3"),
+  sheet3Search: document.getElementById("sheet3-search"),
+  sheet3FilterRegion: document.getElementById("sheet3-filter-region"),
+  sheet3FilterDiscrepancy: document.getElementById("sheet3-filter-discrepancy"),
+  sheet3Counter: document.getElementById("sheet3-counter"),
+  sheet3TheadRow: document.getElementById("sheet3-thead-row"),
+  sheet3Tbody: document.getElementById("sheet3-tbody"),
+  sheet3Tfoot: document.getElementById("sheet3-tfoot"),
 
   // Modals
   passportModal: document.getElementById("passport-modal"),

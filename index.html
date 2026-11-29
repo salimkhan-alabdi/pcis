@@ -128,6 +128,10 @@
         </div>
 
         <!-- Tabs Navigation (10 Modules from ТЗ) -->
+          <button class="tab-btn sheet-tab-btn" data-tab="tab-participants" role="tab" id="nav-participants" style="background: rgba(0, 112, 192, 0.22); border-left: 2px solid #0070c0; border-right: 2px solid #0070c0;">
+            <span style="font-weight: 700; color: #70d6ff;">📇 Справочник участников</span>
+            <span class="tab-badge" style="background:#0070c0; color:#fff;">0</span>
+          </button>
         <nav class="tabs-nav" role="tablist">
           <button class="tab-btn active" data-tab="tab-dashboard" role="tab" id="nav-dashboard">
             <span>📊 Главная панель / Dashboard</span>
@@ -159,6 +163,14 @@
           <button class="tab-btn" data-tab="tab-inventory" role="tab" id="nav-inventory">
             <span>📋 7. Инвентаризация</span>
             <span class="tab-badge" id="badge-inventory-count">8</span>
+          </button>
+          <button class="tab-btn sheet-tab-btn" data-tab="tab-sheet2" role="tab" id="nav-sheet2" style="background: rgba(0, 112, 192, 0.22); border-left: 2px solid #0070c0; border-right: 2px solid #0070c0;">
+            <span style="font-weight: 700; color: #70d6ff;">📑 Лист 2 (59 граф)</span>
+            <span class="tab-badge" style="background:#0070c0; color:#fff;">59</span>
+          </button>
+          <button class="tab-btn sheet-tab-btn" data-tab="tab-sheet3" role="tab" id="nav-sheet3" style="background: rgba(0, 112, 192, 0.22); border-left: 2px solid #0070c0; border-right: 2px solid #0070c0;">
+            <span style="font-weight: 700; color: #70d6ff;">📊 Лист 3 (48 граф)</span>
+            <span class="tab-badge" style="background:#0070c0; color:#fff;">48</span>
           </button>
           <button class="tab-btn" data-tab="tab-reports" role="tab" id="nav-reports">
             <span>📈 8. Отчёты и аналитика (13 отчётов)</span>
@@ -672,6 +684,140 @@
                   </tr>
                 </thead>
                 <tbody id="inventory-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- TAB: ЛИСТ 2 (РЕЕСТР 59 КОЛОНОК ИЗ PEMS MICROSOFT EXCEL.XLSX) -->
+        <!-- ============================================================== -->
+        <section id="tab-sheet2" class="tab-content">
+          <div class="section-panel">
+            <div class="section-header-row">
+              <div class="section-title-group">
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <h2>Лист 2: Реестр закупленного и переданного оборудования (59 граф)</h2>
+                  <span class="chip" style="background:#0070c0; color:#fff; font-weight:700;">Шаблон Лист 2</span>
+                </div>
+                <p>Полное соответствие шаблону <code>PEMS Microsoft Excel.xlsx</code> (Лист 2). Закупки, сопутствующие расходы (USD/UZS), логистика, страхование, таможня и акты передачи Sanepidqo‘m.</p>
+              </div>
+              <div style="display:flex; gap:8px;">
+                <button class="btn btn-primary" id="btn-export-sheet2">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                  <span>📥 Скачать Лист 2 (.xlsx)</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Metadata info strip -->
+            <div style="background: rgba(0, 112, 192, 0.08); border-left: 4px solid #0070c0; padding: 10px 16px; border-radius: 6px; margin-bottom: 14px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+              <span style="font-size:0.82rem; font-weight:600; color:#163a5f;">
+                🏛 Проект: АБР / АБИИ (PEMS-UZ) &nbsp;|&nbsp; 👨‍💻 Разработчик: <strong>Abdiyev Salimkhon Sanjar ugli</strong> &nbsp;|&nbsp; 📋 Всего граф: <strong>59</strong>
+              </span>
+              <span style="font-size:0.78rem; color:#475569;">
+                Колонки B2:BH2 оформлены в фирменном синем стиле <code>#0070C0</code>
+              </span>
+            </div>
+
+            <div class="filter-toolbar">
+              <input type="text" id="sheet2-search" class="search-input" placeholder="Поиск по 59 графам (контракт, товар, серийный №, регион, получатель)..." />
+              <select id="sheet2-filter-region" class="select-filter">
+                <option value="all">Все регионы (14)</option>
+              </select>
+              <select id="sheet2-filter-contract" class="select-filter">
+                <option value="all">Все контракты</option>
+              </select>
+              <span id="sheet2-counter" class="chip chip-info">Показано: 0 записей</span>
+            </div>
+
+            <div class="table-container sheet-table-container">
+              <table id="table-sheet2" class="data-table sheet-table sheet2-table">
+                <thead>
+                  <tr id="sheet2-thead-row"></tr>
+                </thead>
+                <tbody id="sheet2-tbody"></tbody>
+                <tfoot id="sheet2-tfoot"></tfoot>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================== -->
+        <!-- TAB: ЛИСТ 3 (СВОДНЫЙ МАСТЕР-РЕЕСТР 48 КОЛОНОК С ФОРМУЛАМИ) -->
+        <!-- ============================================================== -->
+        <section id="tab-sheet3" class="tab-content">
+          <div class="section-panel">
+            <div class="section-header-row">
+              <div class="section-title-group">
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <h2>Лист 3: Сводный мастер-реестр оборудования и инвентаризации (48 граф)</h2>
+                  <span class="chip" style="background:#0070c0; color:#fff; font-weight:700;">Шаблон Лист 3</span>
+                </div>
+                <p>Полное соответствие шаблону <code>PEMS Microsoft Excel.xlsx</code> (Лист 3). Автоматический расчёт по формулам AE, AF, AO, AP, AS, AU и итоговая строка «Всего».</p>
+              </div>
+              <div style="display:flex; gap:8px;">
+                <button class="btn btn-primary" id="btn-export-sheet3">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                  <span>📥 Скачать Лист 3 (.xlsx)</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Active formulas strip -->
+            <div class="formula-chips-bar" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap:8px; margin-bottom:14px;">
+              <div class="formula-card">
+                <span class="formula-tag">AE (USD)</span>
+                <span class="formula-code">=+R+U+W+Y+AA+AC</span>
+                <span class="formula-desc">Общая сумма контракта USD</span>
+              </div>
+              <div class="formula-card">
+                <span class="formula-tag">AF (UZS)</span>
+                <span class="formula-code">=+S+V+X+Z+AB+AD</span>
+                <span class="formula-desc">Общая сумма контракта UZS</span>
+              </div>
+              <div class="formula-card">
+                <span class="formula-tag">AO (USD)</span>
+                <span class="formula-code">=AN * Q</span>
+                <span class="formula-desc">Сумма по акту передачи USD</span>
+              </div>
+              <div class="formula-card">
+                <span class="formula-tag">AP (UZS)</span>
+                <span class="formula-code">=AN * R</span>
+                <span class="formula-desc">Сумма по акту передачи UZS</span>
+              </div>
+              <div class="formula-card">
+                <span class="formula-tag">AS</span>
+                <span class="formula-code">=+AN</span>
+                <span class="formula-desc">Учётное количество (Hisob)</span>
+              </div>
+              <div class="formula-card">
+                <span class="formula-tag">AU</span>
+                <span class="formula-code">=+AS - AT</span>
+                <span class="formula-desc">Расхождение инвентаризации</span>
+              </div>
+            </div>
+
+            <div class="filter-toolbar">
+              <input type="text" id="sheet3-search" class="search-input" placeholder="Поиск по 48 графам (контракт, трансфер, товар, серийный №, инв. №)..." />
+              <select id="sheet3-filter-region" class="select-filter">
+                <option value="all">Все регионы (14)</option>
+              </select>
+              <select id="sheet3-filter-discrepancy" class="select-filter">
+                <option value="all">Все записи</option>
+                <option value="discrepancy">С расхождениями (Farq ≠ 0)</option>
+                <option value="match">Без расхождений (Farq = 0)</option>
+              </select>
+              <span id="sheet3-counter" class="chip chip-info">Показано: 0 записей</span>
+            </div>
+
+            <div class="table-container sheet-table-container">
+              <table id="table-sheet3" class="data-table sheet-table sheet3-table">
+                <thead>
+                  <tr id="sheet3-thead-row"></tr>
+                </thead>
+                <tbody id="sheet3-tbody"></tbody>
+                <tfoot id="sheet3-tfoot"></tfoot>
               </table>
             </div>
           </div>

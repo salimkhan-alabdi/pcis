@@ -169,6 +169,26 @@ export const DEFAULT_PROJECT_METADATA = {
 
 // ====================================================================
 // MODULE 1: ТЭО и Распределение оборудования (Feasibility Study Allocation)
+
+// --------------------------------------------------------------------
+// MODULE X: Справочник участников и получателей оборудования (Participants Directory)
+// --------------------------------------------------------------------
+export const PARTICIPANT_FIELDS = [
+  "INN",
+  "FullName",
+  "ShortName",
+  "Region",
+  "City",
+  "LegalAddress",
+  "DirectorName",
+  "Phone",
+  "Email",
+  "Status"
+];
+
+export const DEFAULT_PARTICIPANTS = [];
+
+// MODULE 1: ТЭО и Распределение оборудования (Feasibility Study Allocation)
 // ====================================================================
 export const DEFAULT_TEO_ITEMS = [
   {
